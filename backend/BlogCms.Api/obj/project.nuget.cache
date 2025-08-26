@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "QL2cnLnq4Rg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\anand\\source\\repos\\Sampleprototype\\blog-cms\\backend\\BlogCms.Api\\BlogCms.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\anand\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\anand\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
