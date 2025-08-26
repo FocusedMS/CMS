@@ -1,0 +1,16 @@
+﻿# Dotnet
+**/bin/
+**/obj/
+
+# Node
+**/node_modules/
+**/dist/
+
+# Logs
+**/npm-debug.log*
+**/yarn-error.log*
+
+# Env
+**/.env
+**/.env.*
+
